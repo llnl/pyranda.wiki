@@ -7,11 +7,12 @@ Welcome to the pyranda project Wiki pages.  This is a great place for tutorials,
 
 ## Tutorials
 1. [Simple 1D advection problem ](https://github.com/LLNL/pyranda/blob/master/README.md)
-2. Euler equations in 2D
-3. Navier Stokes in 3D - Taylor Green Vortex
-4. Plotting and manipulating data.
-5. Restarts and visualization files.
-6. Adding physics capabilities
+2. Pyranda simulation class basics
+3. Euler equations in 2D
+4. Navier Stokes in 3D - Taylor Green Vortex
+5. Plotting and manipulating data.
+6. Restarts and visualization files.
+7. Adding physics capabilities
 
 
 
