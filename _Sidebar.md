@@ -1,6 +1,6 @@
 # Quickstart
-[Installation]
-[Example 1](README)
+* [Installation](https://github.com/LLNL/pyranda/blob/master/INSTALL.md)
+* [Pyranda Basics- 1D advection](https://github.com/LLNL/pyranda/blob/master/README.md)
 
 # Tutorials
-[SOD Shock Tube](SOD)
+* [SOD Shock Tube](https://github.com/LLNL/pyranda/wiki/SOD-Shock-Tube-Problem)
