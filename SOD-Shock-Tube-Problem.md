@@ -1,7 +1,7 @@
 # Example 2- SOD Shock Tube
 
 Here we solve the 1D Euler equations.  Compressibility effects are present in this case and numerical instabilities arise near shock waves.  Artificial viscosity is used to regularize the solution near shocks.
-In this tutorial we introduce a pyranda "package" (*pyrandaBC*) which is added to the simulation object.
+In this tutorial we introduce a pyranda "package" (`pyrandaBC`) which is added to the simulation object.
 
 ## 1. Import pyranda packages
 
@@ -19,7 +19,7 @@ This command specifies a 1D domain (since only the 'xdom' option is given) is cr
 ```python
 ss.addPackage( pyrandaBC(ss) )
 ```
-This will allow the ss simulation object to access special functions of the package in the parsing language.  In this case we will be using the 'bc.const' function.
+This will allow the `ss` simulation object to access special functions of the package in the parsing language.  In this case we will be using the `bc.const` function.
 
 ## 4. Define the Euler equations.
 ```python
