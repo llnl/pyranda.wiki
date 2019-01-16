@@ -11,7 +11,7 @@ from pyranda import pyrandaSim, pyrandaBC
 
 ## 2. Specify a mesh using pyranda syntax shorthand
 ```python
-ss = pyrandaSim('sod','xdom=(0,2,200)')
+ss = pyrandaSim('sod','xdom=(0.0,6.0,200)')
 ```
 This command specifies a 1D domain (since only the 'xdom' option is given) is created with a range from 0 to 2, discretized with 200 equally spaced points.
 
