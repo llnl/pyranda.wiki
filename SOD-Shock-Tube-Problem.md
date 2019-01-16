@@ -83,3 +83,5 @@ ss.plot.plot('rho','b.-')
 The `pyrandaSim` object (`ss` in this example) has built in plotting using matplotlib.  Using the this will ensure plotting work in parallel runs and makes accessing the data quicker than using matplotlib directly.
 
 
+![](https://github.com/LLNL/pyranda/blob/master/docs/images/SOD.png)
+
