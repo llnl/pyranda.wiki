@@ -14,7 +14,7 @@ Pyranda solves systems of PDEs (operators, algebraic closures, boundary conditio
 ## Tutorials
 1. [Simple 1D advection problem ](https://github.com/LLNL/pyranda/blob/master/README.md)
 2. [SOD Shock Tube](https://github.com/LLNL/pyranda/wiki/SOD-Shock-Tube-Problem)
-3. Euler equations in 2D
+3. [Euler equations in 2D](https://github.com/LLNL/pyranda/wiki/2D-Euler-equations)
 4. Navier Stokes in 3D - Taylor Green Vortex
 5. Plotting and manipulating data.
 6. Restarts and visualization files.
