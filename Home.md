@@ -11,8 +11,6 @@ Welcome to the pyranda project Wiki pages.
 | .__/ \__, |_|  \__,_|_| |_|\__,_|\__,_|
 | |     __/ |                            
 |_|    |___/                             
-
-Version 1.0
 ```
 Copyright (c) 2018 Lawrence Livermore National Laboratory (LLNL-CODE-749864)
 All rights reserved. 
