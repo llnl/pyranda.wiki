@@ -1,6 +1,7 @@
 # Example 3: 2D Euler equations
 
 In this problem we define a two-dimensional mesh and describe the Euler equations in 2D.
+The source for this example can be found [here.](https://github.com/LLNL/pyranda/blob/master/examples/tutorials/Euler2D.py)
 
 ## 1- Import pyranda, etc
 ```python
@@ -81,3 +82,4 @@ ss.plot.figure(1)
 ss.plot.clf()
 ss.plot.contourf('umag',16)
 ```
+![](https://github.com/LLNL/pyranda/blob/master/docs/images/Euler2D.png)
