@@ -179,5 +179,8 @@ while tt > time:
 ss.writeRestart()
 ```
 
-## 6- Plot the pressure field
+## 6- Plot the pressure field using Visit
+This example uses the `pyrandaSim.write` function which generate a 'pyranda.visit' file.  This file can be visualized using the [Visit tool](https://wci.llnl.gov/simulation/computer-codes/visit).
+
+![](https://github.com/LLNL/pyranda/blob/master/docs/images/cylinder.png)
 
