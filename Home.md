@@ -16,7 +16,7 @@ Pyranda solves systems of PDEs (operators, algebraic closures, boundary conditio
 2. [SOD Shock Tube](https://github.com/LLNL/pyranda/wiki/SOD-Shock-Tube-Problem)
 3. [Euler equations in 2D](https://github.com/LLNL/pyranda/wiki/2D-Euler-equations)
 4. [Navier Stokes in 3D - Taylor Green Vortex](https://github.com/LLNL/pyranda/wiki/Taylor-Green-Vortex--3D-Navier-Stokes-equations)
-5. Plotting and manipulating data.
+5. [Super-sonic flow past a cylinder](https://github.com/LLNL/pyranda/wiki/Super-sonic-flow-past-a-cylinder)
 6. Restarts and visualization files.
 7. Adding physics capabilities
 
