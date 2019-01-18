@@ -15,7 +15,7 @@ Welcome to the pyranda project Wiki pages.
 Copyright (c) 2018 Lawrence Livermore National Laboratory (LLNL-CODE-749864)
 All rights reserved. 
 ## Pyranda Overview
-Pyranda is a mini-app for the [Miranda Code](https://wci.llnl.gov/simulation/computer-codes/miranda) developed at [Lawrence Livermore National Laboratory](https://www.llnl.gov).  Pyranda is a python extension and is a library designed to solved Hyperbolic systems of PDEs on structured grids with a high-order finite difference method.
+Pyranda is a mini-app for the [Miranda Code](https://wci.llnl.gov/simulation/computer-codes/miranda) developed at [Lawrence Livermore National Laboratory](https://www.llnl.gov).  Pyranda is a python extension and is a library designed to solve Hyperbolic systems of PDEs on structured grids with a high-order finite difference method.
 
 Pyranda solves systems of PDEs (operators, algebraic closures, boundary conditions, initial conditions) are described in simple mathematical text.  Problems can therefore, be quickly setup and models prototyped by simply writing them down.
 
