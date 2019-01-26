@@ -7,5 +7,6 @@
 * [2D Euler equations](https://github.com/LLNL/pyranda/wiki/2D-Euler-equations)
 * [Taylor-Green Vortex](https://github.com/LLNL/pyranda/wiki/Taylor-Green-Vortex--3D-Navier-Stokes-equations)
 * [Super-sonic flow past a cylinder](https://github.com/LLNL/pyranda/wiki/Super-sonic-flow-past-a-cylinder)
+* [Flow past a NACA airfoil](https://github.com/LLNL/pyranda/wiki/Flow-past-a-NACA-airfoil)
 
 # User Guides
