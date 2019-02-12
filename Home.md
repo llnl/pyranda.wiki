@@ -30,6 +30,7 @@ Pyranda solves systems of PDEs (operators, algebraic closures, boundary conditio
 * [Navier Stokes in 3D - Taylor Green Vortex](https://github.com/LLNL/pyranda/wiki/Taylor-Green-Vortex--3D-Navier-Stokes-equations)
 * [Super-sonic flow past a cylinder](https://github.com/LLNL/pyranda/wiki/Super-sonic-flow-past-a-cylinder)
 * [Flow past a NACA airfoil](https://github.com/LLNL/pyranda/wiki/Flow-past-a-NACA-airfoil)
+* [Compressible Turbulent Boundary Layer](https://github.com/LLNL/pyranda/wiki/Compressible-Turbulent-Boundary-Layer)
 
 ## User guides
 * Restarts and visualization files.
