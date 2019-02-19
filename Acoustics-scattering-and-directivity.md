@@ -66,3 +66,6 @@ if (ss.PyMPI.master):
 ### Directivity and Contour Plots
 Running the test case with the '128' option give the following results.
 
+![](https://github.com/LLNL/pyranda/blob/master/docs/images/pressure.png)
+
+![](https://github.com/LLNL/pyranda/blob/master/docs/images/directivity.png)
