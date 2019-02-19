@@ -9,5 +9,6 @@
 * [Super-sonic flow past a cylinder](https://github.com/LLNL/pyranda/wiki/Super-sonic-flow-past-a-cylinder)
 * [Flow past a NACA airfoil](https://github.com/LLNL/pyranda/wiki/Flow-past-a-NACA-airfoil)
 * [Compressible Turbulent Boundary Layer](https://github.com/LLNL/pyranda/wiki/Compressible-Turbulent-Boundary-Layer)
+* [Acoustics scattering and directivity](https://github.com/LLNL/pyranda/wiki/Acoustics-scattering-and-directivity)
 
 # User Guides
