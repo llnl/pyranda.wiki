@@ -1,6 +1,4 @@
 # Example 5: Super-sonic flow past a cylinder
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1vvVtmau6NZdIbS01fdk4_QH0HCLDtr2B)
-
 In this example we introduce how to define and use curvilinear meshes.  Meshes can be define as functions if orthogonal basis (i,j,k) which are passed as part of the mesh_options dictionary.
 
 ## 1- Import pyranda, etc
