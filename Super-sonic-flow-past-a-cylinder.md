@@ -1,5 +1,5 @@
 # Example 5: Super-sonic flow past a cylinder
-In this example we introduce how to define and use curvilinear meshes.  Meshes can be define as functions if orthogonal basis (i,j,k) which are passed as part of the mesh_options dictionary.
+In this example we introduce how to define and use curvilinear meshes.  Meshes can be defined as functions of orthogonal basis (i,j,k) which are passed as part of the mesh_options dictionary.
 
 ## 1- Import pyranda, etc
 ```python
@@ -22,6 +22,7 @@ s0 = numpy.sqrt( p0 / rho0 * gamma )
 u0 = s0 * mach
 e0 = p0/(gamma-1.0) + rho0*.5*u0*u0
 ```
+Note, here we've introduced another package.  `pyrandaIBM` enables access to an immersed boundary method (IBM) which allows non-mesh conforming geometries to be represented on the grid.
 
 ## 2- Initialize a 2D mesh using a mesh dictionary
 ```python
