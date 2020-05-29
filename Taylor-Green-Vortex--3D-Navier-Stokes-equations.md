@@ -93,6 +93,7 @@ while time < tstop:
     ENST.append(enst)
     TKE.append(tke)
 ```
+In the code above, we compute the integrated (summed) value for the Turbulent Kinetic Energy (TKE) and the Enstrophy (ENST).  
 
 ## 6. Plot the data. 
 We can use the `plot.contourf` command, now with arguments specifying the slice.
