@@ -13,7 +13,7 @@ from pyranda import pyrandaSim, pyrandaBC
 ```python
 ss = pyrandaSim('sod','xdom=(0.0,6.0,200)')
 ```
-This command specifies a 1D domain (since only the 'xdom' option is given) is created with a range from 0 to 2, discretized with 200 equally spaced points.
+This command specifies a 1D domain (since only the 'xdom' option is given) is created with a range from 0 to 6, discretized with 200 equally spaced points.
 
 ## 3. Turn on the pyrandaBC package
 ```python
